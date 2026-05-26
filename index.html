@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ISABERA - Carpintería y Maderera en Luque, Paraguay. Muebles a medida, tirantes, vigas, terciadas, puertas, ventanas y revestimientos. Hecho en Paraguay con calidad artesanal.">
+  <meta name="theme-color" content="#8B5E3C">
+
+  <!-- Open Graph (para compartir en redes) -->
+  <meta property="og:title"       content="ISABERA – Carpintería & Maderera | Luque, Paraguay">
+  <meta property="og:description" content="Muebles a medida, tirantes, vigas, terciadas, puertas y revestimientos. Calidad artesanal paraguaya desde Luque.">
+  <meta property="og:image"       content="imagenes/IsabelaLogoPrincipal.jpg">
+  <meta property="og:type"        content="website">
+
+  <title>ISABERA – Carpintería & Maderera | Luque, Paraguay</title>
+
+  <!-- Fuentes -->
+   <link rel="icon" type="image/png" href="imagenes/IsaberaLogoPrincipal-removebg-preview.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="" href="">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════
+     NAVBAR
+     ══════════════════════════════════════════════ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo" aria-label="ISABERA – Inicio">
+    <img
+      src="imagenes/IsaberaLogoPrincipal-removebg-preview.png"
+      alt="Logo ISABERA"
+      class="nav-logo-img"
+      width="44" height="44"
+    >
+    <span class="nav-logo-text">ISABERA</span>
+  </a>
+
+  <ul class="nav-links" id="navLinks" role="list">
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#trabajos">Trabajos</a></li>
+    <li><a href="#horario">Horario</a></li>
+    <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+  </ul>
+
+  <button
+    class="nav-hamburger"
+    id="hamburger"
+    aria-label="Abrir menú"
+    aria-expanded="false"
+    aria-controls="navLinks"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════
+     HERO
+     ══════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-wood-lines" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span aria-hidden="true"></span>
+      Hecho en Paraguay · Luque
+    </div>
+
+    <h1 class="hero-title">
+      Madera que<br><em>cuenta</em><br>una historia
+    </h1>
+
+    <p class="hero-subtitle">
+      Carpintería y maderera artesanal en el corazón de Luque. Desde muebles a medida hasta vigas y terciadas, trabajamos la madera con el oficio de siempre.
+    </p>
+
+    <div class="hero-buttons">
+      <a
+        href="https://api.whatsapp.com/send/?phone=%2B595976232223&text=Hola%20ISABERA,%20quisiera%20pedir%20un%20presupuesto&type=phone_number&app_absent=0"
+        class="btn-primary"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Pedir presupuesto por WhatsApp"
+      >
+        <!-- WhatsApp icon -->
+        <svg width="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Pedir Presupuesto
+      </a>
+      <a href="#productos" class="btn-secondary">Ver Productos</a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">+20</div>
+        <div class="hero-stat-label">Años de experiencia</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">5</div>
+        <div class="hero-stat-label">Líneas de productos</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">100%</div>
+        <div class="hero-stat-label">Paraguayo</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ilustración decorativa veta de madera -->
+  <div class="hero-visual" aria-hidden="true">
+    <img src="imagenes/IsaberaLogoPrincipal-removebg-preview.png" alt="">
+    <!--
+    /*
+    <svg viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg" opacity="0.18">
+      <ellipse cx="210" cy="190" rx="180" ry="155" fill="none" stroke="#8B5E3C" stroke-width="1.5"/>
+      <ellipse cx="210" cy="190" rx="140" ry="115" fill="none" stroke="#8B5E3C" stroke-width="1.5"/>
+      <ellipse cx="210" cy="190" rx="100" ry="80"  fill="none" stroke="#8B5E3C" stroke-width="1.5"/>
+      <ellipse cx="210" cy="190" rx="60"  ry="48"  fill="none" stroke="#8B5E3C" stroke-width="1.5"/>
+      <ellipse cx="210" cy="190" rx="24"  ry="19"  fill="#8B5E3C" opacity="0.4"/>
+      <path d="M210 60 C185 90 162 115 162 140 C162 168 184 185 210 185 C236 185 258 168 258 140 C258 115 235 90 210 60Z" fill="#3A7D44" opacity="0.55"/>
+      <rect x="204" y="185" width="12" height="50" fill="#6B4422" opacity="0.55" rx="3"/>
+    </svg> -->
+  </div>
+</section>
+
+<!-- Banda tricolor paraguaya -->
+<div class="py-stripe" aria-hidden="true"></div>
+
+
+<!-- ══════════════════════════════════════════════
+     CARRUSEL DE IMÁGENES
+     ══════════════════════════════════════════════ -->
+<section id="carrusel" aria-label="Galería de imágenes ISABERA">
+  <div class="carrusel-track-wrap">
+    <div class="carrusel-track" role="list">
+
+      <div class="carrusel-slide" role="listitem">
+        <img src="imagenes/fachadaIsabera.jpg" alt="Fachada del local ISABERA en Luque" loading="eager">
+        <div class="carrusel-overlay" aria-hidden="true"></div>
+        <div class="carrusel-caption">
+          <h3>Nuestro local en Luque</h3>
+          <p>De las Residentas, Luque – Paraguay</p>
+        </div>
+      </div>
+
+      <div class="carrusel-slide" role="listitem">
+        <img src="imagenes/Maderas.jpg" alt="Stock de maderas nobles en ISABERA" loading="lazy">
+        <div class="carrusel-overlay" aria-hidden="true"></div>
+        <div class="carrusel-caption">
+          <h3>Maderas seleccionadas</h3>
+          <p>Yvyrapytã, Kurupay, Lapacho y más</p>
+        </div>
+      </div>
+
+      <div class="carrusel-slide" role="listitem">
+        <img src="imagenes/Puerta1.jpg" alt="Puerta de madera maciza fabricada en ISABERA" loading="lazy">
+        <div class="carrusel-overlay" aria-hidden="true"></div>
+        <div class="carrusel-caption">
+          <h3>Puertas a medida</h3>
+          <p>Madera maciza y enchapada con acabado premium</p>
+        </div>
+      </div>
+
+      <div class="carrusel-slide" role="listitem">
+        <img src="imagenes/Revestimiento pisos.jpg" alt="Revestimientos y pisos de madera" loading="lazy">
+        <div class="carrusel-overlay" aria-hidden="true"></div>
+        <div class="carrusel-caption">
+          <h3>Pisos y revestimientos</h3>
+          <p>Madera sólida para paredes, techos y pisos</p>
+        </div>
+      </div>
+
+      <div class="carrusel-slide" role="listitem">
+        <img src="imagenes/DiseñoYProyectos.jpg" alt="Diseño y proyectos de carpintería" loading="lazy">
+        <div class="carrusel-overlay" aria-hidden="true"></div>
+        <div class="carrusel-caption">
+          <h3>Diseño y proyectos</h3>
+          <p>Te acompañamos desde el boceto hasta la entrega</p>
+        </div>
+      </div>
+
+      <div class="carrusel-slide" role="listitem">
+        <img src="imagenes/Vigas_Tirantes.jpg" alt="Tirantes y vigas de madera para construcción" loading="lazy">
+        <div class="carrusel-overlay" aria-hidden="true"></div>
+        <div class="carrusel-caption">
+          <h3>Tirantes y vigas</h3>
+          <p>Estructura tu obra con las mejores maderas</p>
+        </div>
+      </div>
+
+    </div><!-- /carrusel-track -->
+
+    <!-- Controles -->
+    <button class="carrusel-btn carrusel-prev" aria-label="Imagen anterior">
+      <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="carrusel-btn carrusel-next" aria-label="Imagen siguiente">
+      <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+
+    <!-- Dots -->
+    <div class="carrusel-dots" role="tablist" aria-label="Navegación del carrusel"></div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     NOSOTROS
+     ══════════════════════════════════════════════ -->
+<section id="nosotros">
+  <div class="nosotros-img-wrap fade-in">
+    <img
+      src="imagenes/fachadaIsabera.jpg"
+      alt="Local de ISABERA en Luque, Paraguay"
+      class="nosotros-foto"
+      loading="lazy"
+    >
+    <div class="nosotros-badge-img">
+      <strong>+20</strong>
+      <span>Años en el<br>mercado</span>
+    </div>
+  </div>
+
+  <div class="fade-in fade-in-delay-2">
+    <span class="section-label">Nuestra Historia</span>
+    <h2 class="section-title">Tradición artesanal paraguaya en cada pieza</h2>
+    <p>ISABERA nació con el propósito de llevar la mejor carpintería y materiales de construcción a los hogares y proyectos de Paraguay. Con sede en Luque, trabajamos con las maderas nativas más valoradas del país, combinando el oficio artesanal con la calidad que merecen nuestros clientes.</p>
+    <p style="margin-top:1rem;">Cada viga, cada tablero y cada mueble que sale de nuestro taller lleva consigo el compromiso de la madera bien trabajada, hecha en Paraguay, para el Paraguay.</p>
+
+    <div class="mv-grid">
+      <div class="mv-card">
+        <h4>Misión</h4>
+        <p>Proveer madera y carpintería de calidad, accesible, con el sello artesanal paraguayo que distingue cada trabajo.</p>
+      </div>
+      <div class="mv-card">
+        <h4>Visión</h4>
+        <p>Ser la maderera de referencia en la región Central, reconocida por la calidad, honestidad y el amor al oficio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     PRODUCTOS
+     ══════════════════════════════════════════════ -->
+<section id="productos">
+  <div class="productos-intro fade-in">
+    <span class="section-label">Lo que hacemos</span>
+    <h2 class="section-title">Nuestros Productos & Servicios</h2>
+    <p>Desde estructuras hasta mobiliario, cubrimos todas las necesidades de madera para tu hogar, local o proyecto de construcción.</p>
+  </div>
+
+  <div class="productos-grid">
+
+    <article class="producto-card fade-in fade-in-delay-1">
+      <img src="imagenes/Set_Cama_Velador.jpg" alt="Set de cama y velador a medida" class="producto-img" loading="lazy">
+      <div class="producto-body">
+        <div class="producto-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="4" rx="1"/><rect x="2" y="14" width="20" height="4" rx="1"/></svg>
+        </div>
+        <h3>Muebles a Medida</h3>
+        <p>Dormitorios, cocinas, oficinas y locales comerciales. Diseñamos y fabricamos según tus necesidades.</p>
+      </div>
+    </article>
+
+    <article class="producto-card fade-in fade-in-delay-2">
+      <img src="imagenes/Vigas.jpg" alt="Vigas y tirantes de madera noble" class="producto-img" loading="lazy">
+      <div class="producto-body">
+        <div class="producto-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="4" rx="1"/><rect x="2" y="14" width="20" height="4" rx="1"/></svg>
+        </div>
+        <h3>Tirantes y Vigas</h3>
+        <p>Estructura tu obra con Yvyrapytã, Kurupay, Lapacho, Listones y Alfagias. Corte a medida disponible.</p>
+      </div>
+    </article>
+
+    <article class="producto-card fade-in fade-in-delay-3">
+      <img src="imagenes/MaderasBlancas.jpg" alt="Terciadas y tableros de madera" class="producto-img" loading="lazy">
+      <div class="producto-body">
+        <div class="producto-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2"/><line x1="12" y1="2" x2="12" y2="22" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Terciadas y Tableros</h3>
+        <p>Terciadas, MDF, OSB y tableros de distintos espesores para construcción, carpintería y mobiliario.</p>
+      </div>
+    </article>
+
+    <article class="producto-card fade-in fade-in-delay-4">
+      <img src="imagenes/Puerta2.jpg" alt="Puertas de madera fabricadas a medida" class="producto-img" loading="lazy">
+      <div class="producto-body">
+        <div class="producto-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="3" y="2" width="18" height="22" rx="2"/><circle cx="12" cy="14" r="2"/></svg>
+        </div>
+        <h3>Puertas y Ventanas</h3>
+        <p>Fabricación de puertas y ventanas en madera maciza o enchapada. Diseños clásicos y modernos.</p>
+      </div>
+    </article>
+
+    <article class="producto-card fade-in fade-in-delay-5">
+      <img src="imagenes/Revestimiento pisos.jpg" alt="Revestimientos y pisos de madera" class="producto-img" loading="lazy">
+      <div class="producto-body">
+        <div class="producto-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M2 20h20M2 16h20M2 12h20" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Revestimientos y Pisos</h3>
+        <p>Revestimientos para paredes y techos, pisos de madera sólida y laminados de alta durabilidad.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     MADERAS QUE TRABAJAMOS
+     ══════════════════════════════════════════════ -->
+<section id="maderas">
+  <span class="section-label fade-in">Nuestro Stock</span>
+  <h2 class="section-title fade-in">Maderas que trabajamos</h2>
+  <p class="fade-in">Especies nativas del Paraguay y la región, reconocidas por su dureza, durabilidad y belleza natural.</p>
+
+  <div class="maderas-grid fade-in fade-in-delay-1">
+
+    <div class="madera-card">
+      <img src="imagenes/Maderas.jpg" alt="Maderas nobles en stock" class="madera-card-img" loading="lazy">
+      <div class="madera-card-body">
+        <h4>🌳 Yvyrapytã</h4>
+        <p>Madera dura y rojiza, ideal para estructuras y muebles de alta durabilidad.</p>
+      </div>
+    </div>
+
+    <div class="madera-card">
+      <img src="imagenes/Vigas2.jpg" alt="Vigas de Kurupay" class="madera-card-img" loading="lazy">
+      <div class="madera-card-body">
+        <h4>🌲 Kurupay</h4>
+        <p>Extremadamente resistente, perfecta para vigas, tirantes y estructuras pesadas.</p>
+      </div>
+    </div>
+
+    <div class="madera-card">
+      <img src="imagenes/Vigas_Tirantes.jpg" alt="Tirantes de Lapacho" class="madera-card-img" loading="lazy">
+      <div class="madera-card-body">
+        <h4>🌿 Lapacho</h4>
+        <p>Una de las maderas más nobles del Paraguay. Resistente y de hermosa veta.</p>
+      </div>
+    </div>
+
+    <div class="madera-card">
+      <img src="imagenes/MaderasBlancas.jpg" alt="Listones y tableros blancos" class="madera-card-img" loading="lazy">
+      <div class="madera-card-body">
+        <h4>🪵 Listones & Alfagias</h4>
+        <p>Para revestimientos, cielorrasos y estructuras livianas de todo tipo.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="maderas-chips fade-in fade-in-delay-2">
+    <div class="madera-chip">📦 MDF</div>
+    <div class="madera-chip">🏗️ OSB</div>
+    <div class="madera-chip">🪜 Terciada Nacional</div>
+    <div class="madera-chip">✂️ Corte a medida</div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     TRABAJOS ENTREGADOS
+     ══════════════════════════════════════════════ -->
+<section id="trabajos">
+  <div class="trabajos-intro fade-in">
+    <span class="section-label">Resultados reales</span>
+    <h2 class="section-title">Trabajos entregados</h2>
+    <p>Cada proyecto es una muestra del compromiso de ISABERA con la calidad. Hacé clic en cualquier imagen para verla ampliada.</p>
+  </div>
+
+  <div class="trabajos-grid">
+
+    <article
+      class="trabajo-card fade-in fade-in-delay-1"
+      data-src="imagenes/TrabajoEntregado1.jpg"
+      data-caption="Trabajo terminado – Mueble a medida"
+    >
+      <img src="imagenes/TrabajoEntregado1.jpg" alt="Trabajo entregado: mueble a medida" class="trabajo-card-img" loading="lazy">
+      <span class="trabajo-card-badge">Entregado ✓</span>
+      <div class="trabajo-card-body">
+        <h3>Mueble a medida</h3>
+        <p>Proyecto residencial finalizado con acabado premium en madera nativa.</p>
+      </div>
+    </article>
+
+    <article
+      class="trabajo-card fade-in fade-in-delay-2"
+      data-src="imagenes/TrabajoEntregado2.jpg"
+      data-caption="Trabajo terminado – Placards y armarios"
+    >
+      <img src="imagenes/TrabajoEntregado2.jpg" alt="Trabajo entregado: placards y armarios" class="trabajo-card-img" loading="lazy">
+      <span class="trabajo-card-badge">Entregado ✓</span>
+      <div class="trabajo-card-body">
+        <h3>Placards y armarios</h3>
+        <p>Diseño y fabricación de placards a medida para dormitorio principal.</p>
+      </div>
+    </article>
+
+    <article
+      class="trabajo-card fade-in fade-in-delay-3"
+      data-src="imagenes/TrabajoEntregado3.jpg"
+      data-caption="Trabajo terminado – Cocina integral"
+    >
+      <img src="imagenes/TrabajoEntregado3.jpg" alt="Trabajo entregado: cocina integral" class="trabajo-card-img" loading="lazy">
+      <span class="trabajo-card-badge">Entregado ✓</span>
+      <div class="trabajo-card-body">
+        <h3>Cocina integral</h3>
+        <p>Mobiliario de cocina completo con muebles altos, bajos y cubierta.</p>
+      </div>
+    </article>
+
+    <article
+      class="trabajo-card fade-in fade-in-delay-4"
+      data-src="imagenes/Placard.jpg"
+      data-caption="Placard moderno con puertas corredizas"
+    >
+      <img src="imagenes/Placard.jpg" alt="Placard moderno con puertas corredizas" class="trabajo-card-img" loading="lazy">
+      <span class="trabajo-card-badge">Entregado ✓</span>
+      <div class="trabajo-card-body">
+        <h3>Placard corredizo</h3>
+        <p>Placard con puertas corredizas y organización interior completa.</p>
+      </div>
+    </article>
+
+    <article
+      class="trabajo-card fade-in fade-in-delay-5"
+      data-src="imagenes/Set_Cama_Velador.jpg"
+      data-caption="Set cama matrimonial con veladores"
+    >
+      <img src="imagenes/Set_Cama_Velador.jpg" alt="Set cama matrimonial con veladores" class="trabajo-card-img" loading="lazy">
+      <span class="trabajo-card-badge">Entregado ✓</span>
+      <div class="trabajo-card-body">
+        <h3>Set cama y veladores</h3>
+        <p>Dormitorio completo: cama doble con cabecera y veladores a juego.</p>
+      </div>
+    </article>
+
+    <article
+      class="trabajo-card fade-in fade-in-delay-1"
+      data-src="imagenes/Velador.jpg"
+      data-caption="Velador de madera noble artesanal"
+    >
+      <img src="imagenes/Velador.jpg" alt="Velador de madera noble" class="trabajo-card-img" loading="lazy">
+      <span class="trabajo-card-badge">Entregado ✓</span>
+      <div class="trabajo-card-body">
+        <h3>Velador artesanal</h3>
+        <p>Velador en madera noble con terminación en barniz satinado.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Banda tricolor paraguaya -->
+<div class="py-stripe" aria-hidden="true"></div>
+
+
+<!-- ══════════════════════════════════════════════
+     VENTAJAS
+     ══════════════════════════════════════════════ -->
+<section id="ventajas">
+  <div class="ventajas-intro fade-in">
+    <span class="section-label">¿Por qué elegirnos?</span>
+    <h2 class="section-title">El sello ISABERA</h2>
+    <p>Más de dos décadas trabajando la madera nos dan la experiencia para garantizar calidad, honestidad y buen precio en cada trabajo.</p>
+  </div>
+
+  <div class="ventajas-grid">
+
+    <div class="ventaja-item fade-in fade-in-delay-1">
+      <div class="ventaja-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg>
+      </div>
+      <h3>Calidad Artesanal</h3>
+      <p>Cada pieza es trabajada con cuidado y experiencia, garantizando un producto duradero y bien terminado.</p>
+    </div>
+
+    <div class="ventaja-item fade-in fade-in-delay-2">
+      <div class="ventaja-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <h3>Entrega a Tiempo</h3>
+      <p>Cumplimos los plazos acordados porque sabemos que tu obra o proyecto no puede esperar.</p>
+    </div>
+
+    <div class="ventaja-item fade-in fade-in-delay-3">
+      <div class="ventaja-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Madera Garantizada</h3>
+      <p>Solo trabajamos con madera de procedencia confiable y especies de comprobada durabilidad.</p>
+    </div>
+
+    <div class="ventaja-item fade-in fade-in-delay-4">
+      <div class="ventaja-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 3H8L6 7h12z"/></svg>
+      </div>
+      <h3>Presupuesto Sin Costo</h3>
+      <p>Pedinos tu cotización sin compromiso. Te asesoramos y te damos el mejor precio del mercado.</p>
+    </div>
+
+    <div class="ventaja-item fade-in fade-in-delay-5">
+      <div class="ventaja-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+      </div>
+      <h3>Atención Personalizada</h3>
+      <p>Te acompañamos desde el diseño hasta la entrega, adaptándonos a tus necesidades y presupuesto.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     HORARIO
+     ══════════════════════════════════════════════ -->
+<section id="horario">
+  <span class="section-label fade-in">Atención al cliente</span>
+  <h2 class="section-title fade-in">Horario de atención</h2>
+
+  <div class="horario-wrap fade-in fade-in-delay-1">
+    <div class="horario-card">
+      <div class="horario-header">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <h3>ISABERA – Horario de atención</h3>
+      </div>
+
+      <div class="horario-rows">
+        <div class="horario-row" data-day="lunes">
+          <span class="horario-dia">Lunes</span>
+          <span class="horario-hora">7:00 a.m. – 6:00 p.m.</span>
+        </div>
+        <div class="horario-row" data-day="martes">
+          <span class="horario-dia">Martes</span>
+          <span class="horario-hora">7:00 a.m. – 6:00 p.m.</span>
+        </div>
+        <div class="horario-row" data-day="miercoles">
+          <span class="horario-dia">Miércoles</span>
+          <span class="horario-hora">7:00 a.m. – 6:00 p.m.</span>
+        </div>
+        <div class="horario-row" data-day="jueves">
+          <span class="horario-dia">Jueves</span>
+          <span class="horario-hora">7:00 a.m. – 6:00 p.m.</span>
+        </div>
+        <div class="horario-row" data-day="viernes">
+          <span class="horario-dia">Viernes</span>
+          <span class="horario-hora">7:00 a.m. – 6:00 p.m.</span>
+        </div>
+        <div class="horario-row" data-day="sabado">
+          <span class="horario-dia">Sábado</span>
+          <span class="horario-hora">7:00 a.m. – 1:00 p.m.</span>
+        </div>
+        <div class="horario-row" data-day="domingo">
+          <span class="horario-dia">Domingo</span>
+          <span class="horario-hora cerrado">Cerrado</span>
+        </div>
+      </div>
+
+      <div class="horario-footer">
+        📍 De las Residentas e/ Leandro González y Silvio Petirossi, Luque &nbsp;·&nbsp;
+        📞 <a href="tel:+595976232223" style="color:inherit;">0976 23 22 23</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     PRESUPUESTO CTA
+     ══════════════════════════════════════════════ -->
+<section id="presupuesto">
+  <h2 class="fade-in">¿Tenés un proyecto en mente?</h2>
+  <p class="fade-in">Pedinos tu presupuesto sin costo. Atendemos proyectos de todos los tamaños. Elegí con quién querés hablar:</p>
+
+  <div class="cta-contactos fade-in fade-in-delay-1">
+    <a
+      href="https://api.whatsapp.com/send/?phone=%2B595976232223&text=Hola%20Eduardo,%20quisiera%20consultar%20sobre%20un%20proyecto&type=phone_number&app_absent=0"
+      class="cta-persona"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="cta-persona-avatar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </div>
+      <div class="cta-persona-info">
+        <small>Consultar con</small>
+        Eduardo – 0976 23 22 23
+      </div>
+    </a>
+
+    <a
+      href="https://api.whatsapp.com/send/?phone=%2B595976232224&text=Hola%20Rafael,%20quisiera%20consultar%20sobre%20un%20proyecto&type=phone_number&app_absent=0"
+      class="cta-persona"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="cta-persona-avatar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </div>
+      <div class="cta-persona-info">
+        <small>Consultar con</small>
+        Rafael – 0976 23 22 24
+      </div>
+    </a>
+  </div>
+
+  <div class="cta-buttons fade-in fade-in-delay-2" style="margin-top:1.5rem;">
+    <a href="tel:+595976232223" class="btn-outline-white">
+      <svg width="16" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.82 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012.73 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.08 6.08l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      Llamar: 0976 23 22 23
+    </a>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     CONTACTO
+     ══════════════════════════════════════════════ -->
+<section id="contacto">
+  <div class="contacto-info">
+    <span class="section-label">Encontranos</span>
+    <h2 class="section-title fade-in">Contacto & Ubicación</h2>
+    <p class="fade-in">Estamos en Luque, Departamento Central. Visitanos o escribinos, con gusto te atendemos.</p>
+
+    <div class="contacto-item fade-in fade-in-delay-1">
+      <div class="contacto-item-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <div class="contacto-item-content">
+        <strong>Dirección</strong>
+        <p>PGG8+JM7, De las Residentas e/ Leandro González<br>y Silvio Petirossi, Luque 2060</p>
+      </div>
+    </div>
+
+    <div class="contacto-item fade-in fade-in-delay-2">
+      <div class="contacto-item-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </div>
+      <div class="contacto-item-content">
+        <strong>WhatsApp – Eduardo</strong>
+        <div class="wa-personas">
+          <a
+            href="https://api.whatsapp.com/send/?phone=%2B595976232223&text=Hola%20ISABERA&type=phone_number&app_absent=0"
+            class="wa-persona-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Eduardo – 0976 23 22 23
+          </a>
+          <a
+            href="https://api.whatsapp.com/send/?phone=%2B595976232224&text=Hola%20ISABERA&type=phone_number&app_absent=0"
+            class="wa-persona-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Rafael – 0976 23 22 24
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contacto-item fade-in fade-in-delay-3">
+      <div class="contacto-item-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <div class="contacto-item-content">
+        <strong>Horario</strong>
+        <p>Lunes a Viernes: 7:00 – 18:00<br>Sábados: 7:00 – 13:00 · Domingos: Cerrado</p>
+      </div>
+    </div>
+
+    <div class="redes fade-in fade-in-delay-4">
+      <a
+        href="https://www.facebook.com/isaberapy/?locale=es_LA"
+        class="red-btn red-fb"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Facebook de ISABERA"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        Facebook
+      </a>
+
+      <a
+        href="https://www.instagram.com/isaberapy/"
+        class="red-btn red-ig"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram de ISABERA"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="white" stroke-width="1.5"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+        Instagram
+      </a>
+
+      <a
+        href="https://api.whatsapp.com/send/?phone=%2B595976232223&text=Hola%20ISABERA&type=phone_number&app_absent=0"
+        class="red-btn red-wa"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp de ISABERA"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div><!-- /contacto-info -->
+
+  <!-- MAPA -->
+  <div class="fade-in fade-in-delay-2">
+    <div class="mapa-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d894.25!2d-57.4952!3d-25.2798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x945da957e3a0bf2f%3A0x8dbd06fd43deebd8f!2sIsabera%20-%20Maderas%2C%20Terciadas%20y%20Carpinter%C3%ADa%20en%20Gral.!5e0!3m2!1ses!2spy!4v1716000000000!5m2!1ses!2spy"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Ubicación ISABERA en Luque, Paraguay"
+      ></iframe>
+      <div class="mapa-label">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        PGG8+JM7, De las Residentas e/ Leandro González y Silvio Petirossi, Luque 2060
+        &nbsp;·&nbsp;
+        <a
+          href="https://www.google.com/maps/place/Isabera+-+Maderas,+Terciadas+y+Carpinter%C3%ADa+en+Gral./@-25.2798,-57.4952,17z"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Ver en Google Maps →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img
+        src="imagenes/IsaberaLogoPrincipal-removebg-preview.png"
+        alt="Logo ISABERA"
+        class="footer-logo-img"
+        loading="lazy"
+        width="56" height="56"
+      >
+      <div class="footer-logo-text">ISABERA</div>
+      <div class="footer-tagline">Hecho en Paraguay · Luque</div>
+      <p>Carpintería y maderera artesanal desde Luque, Paraguay. Calidad en madera para tu hogar y tu obra.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="#nosotros">Nuestra Historia</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#trabajos">Trabajos</a></li>
+        <li><a href="#maderas">Maderas</a></li>
+        <li><a href="#horario">Horario</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://api.whatsapp.com/send/?phone=%2B595976232223" target="_blank" rel="noopener noreferrer">Eduardo – 0976 23 22 23</a></li>
+        <li><a href="https://api.whatsapp.com/send/?phone=%2B595976232224" target="_blank" rel="noopener noreferrer">Rafael – 0976 23 22 24</a></li>
+        <li><a href="https://www.facebook.com/isaberapy/?locale=es_LA"   target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.instagram.com/isaberapy/"               target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.google.com/maps/place/Isabera" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025 ISABERA. Luque, Paraguay. Todos los derechos reservados.</span>
+    <span>Hecho en Paraguay</span>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════
+     WHATSAPP FLOTANTE
+     ══════════════════════════════════════════════ -->
+<a
+  href="https://api.whatsapp.com/send/?phone=%2B595976232223&text=Hola%20Isabera,%20quisiera%20consultar&type=phone_number&app_absent=0"
+  class="wa-float"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Contactar a ISABERA por WhatsApp"
+>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+
+<!-- ══════════════════════════════════════════════
+     LIGHTBOX
+     ══════════════════════════════════════════════ -->
+<div
+  id="lightboxOverlay"
+  class="lightbox-overlay"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Imagen ampliada"
+>
+  <button id="lightboxClose" class="lightbox-close" aria-label="Cerrar">✕</button>
+  <button id="lightboxPrev"  class="lightbox-nav lightbox-prev" aria-label="Imagen anterior">‹</button>
+  <img    id="lightboxImg"   class="lightbox-img" src="" alt="">
+  <button id="lightboxNext"  class="lightbox-nav lightbox-next" aria-label="Imagen siguiente">›</button>
+  <p      id="lightboxCaption" class="lightbox-caption"></p>
+</div>
+
+
+<!-- JavaScript -->
+<script src="js/main.js" defer></script>
+</body>
+</html>
